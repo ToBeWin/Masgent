@@ -1,0 +1,45 @@
+[
+  {
+    "material_id": "local-NaCl-rocksalt",
+    "formula": "NaCl",
+    "reduced_formula": "NaCl",
+    "energy_above_hull": 0.0,
+    "structure": {
+      "@module": "pymatgen.core.structure",
+      "@class": "Structure",
+      "charge": 0,
+      "lattice": {
+        "matrix": [
+          [5.64, 0.0, 0.0],
+          [0.0, 5.64, 0.0],
+          [0.0, 0.0, 5.64]
+        ],
+        "pbc": [true, true, true],
+        "a": 5.64,
+        "b": 5.64,
+        "c": 5.64,
+        "alpha": 90.0,
+        "beta": 90.0,
+        "gamma": 90.0,
+        "volume": 179.406144
+      },
+      "properties": {},
+      "sites": [
+        {
+          "species": [{"element": "Na", "occu": 1}],
+          "abc": [0.0, 0.0, 0.0],
+          "xyz": [0.0, 0.0, 0.0],
+          "label": "Na",
+          "properties": {}
+        },
+        {
+          "species": [{"element": "Cl", "occu": 1}],
+          "abc": [0.5, 0.5, 0.5],
+          "xyz": [2.82, 2.82, 2.82],
+          "label": "Cl",
+          "properties": {}
+        }
+      ]
+    }
+  }
+]
